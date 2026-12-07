@@ -47,8 +47,8 @@
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
-    "@rspack/cli": "^2.3.0",
-    "@rspack/core": "^2.3.0",
+    "@rspack/cli": "^2.3.6",
+    "@rspack/core": "^2.3.6",
     "@storybook/addon-a11y": "^10.6.5",
     "@storybook/addon-docs": "^10.6.5",
     "@storybook/addon-onboarding": "^10.6.5",
